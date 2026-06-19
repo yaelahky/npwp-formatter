@@ -13,6 +13,14 @@
   ],
   "license": "MIT",
   "author": "anandarizkyyuliansyah@gmail.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yaelahky/npwp-formatter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yaelahky/npwp-formatter/issues"
+  },
+  "homepage": "https://github.com/yaelahky/npwp-formatter/blob/master/README.md",
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.cjs",
